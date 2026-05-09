@@ -1,0 +1,48 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #E8E0D8;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: 100%;
+  max-width: 430px;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  background: #FAF7F4;
+}
+
+@media (min-width: 480px) {
+  #root { align-items: center; }
+  .app-shell {
+    height: 844px;
+    border-radius: 24px;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.28);
+  }
+}
+
+/* Scrollbars hidden */
+.scroll-y { overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch; scrollbar-width: none; flex: 1; }
+.scroll-y::-webkit-scrollbar { display: none; }
+.scroll-x { overflow-x: auto; overflow-y: visible; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.scroll-x::-webkit-scrollbar { display: none; }
+
+/* Input / button resets */
+input, button, textarea { font-family: inherit; font-size: inherit; outline: none; }
+button { background: none; border: none; cursor: pointer; padding: 0; }
+img { display: block; }
+
+/* Tap highlight off */
+* { -webkit-tap-highlight-color: transparent; }
